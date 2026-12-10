@@ -221,6 +221,8 @@ CREATE TABLE app.watchlist (
 --
 
 COPY app.alert_fires (key, "position", date, price, fired_at) FROM stdin;
+SPCX|140.45	0	2026-12-10	140.32000732421875	2026-12-10 09:32:49.736148-05
+HTFL|41.74	1	2026-12-10	41.869998931884766	2026-12-10 10:58:07.893535-05
 \.
 
 
