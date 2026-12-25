@@ -264,8 +264,6 @@ ALTER TABLE ONLY app.brief_marks ALTER COLUMN id SET DEFAULT nextval('app.brief_
 --
 
 COPY app.alert_fires (key, "position", date, price, fired_at) FROM stdin;
-NFLX|65.29	0	2026-12-24	65.30500030517578	2026-12-24 09:31:42.628258-05
-NKE|33.14	1	2026-12-24	33.11000061035156	2026-12-24 09:36:44.252843-05
 \.
 
 
